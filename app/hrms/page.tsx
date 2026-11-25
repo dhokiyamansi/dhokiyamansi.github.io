@@ -200,14 +200,6 @@ export default function HrmsCaseStudy() {
             </li>
           ))}
         </ul>
-        <figure className="mt-8 border-l-2 border-accent pl-5">
-          <blockquote className="font-serif text-2xl leading-snug sm:text-3xl">
-            “If you build software like this, our HR jobs will be in danger.”
-          </blockquote>
-          <figcaption className="mt-2 font-mono text-xs uppercase tracking-wider text-faint">
-            A client HR team member, joking, during the requirement sessions
-          </figcaption>
-        </figure>
       </Block>
 
       <div className="mt-16 flex flex-wrap gap-2 border-t border-rule pt-8">
