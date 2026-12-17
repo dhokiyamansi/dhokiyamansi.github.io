@@ -206,8 +206,8 @@ export default function HrmsCaseStudy() {
         <ButtonLink href={`mailto:${profile.email}`} variant="solid">
           Talk to me about it
         </ButtonLink>
-        <ButtonLink href={profile.resume} download>
-          Resume (PDF)
+        <ButtonLink href={profile.resume}>
+          Resume
         </ButtonLink>
         <ButtonLink href="/">Back to home</ButtonLink>
       </div>

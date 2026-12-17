@@ -49,8 +49,8 @@ export default function Home() {
           </Link>
 
           <div className="mt-6 flex flex-wrap gap-2">
-            <ButtonLink href={profile.resume} variant="solid" download>
-              Download resume ↓
+            <ButtonLink href={profile.resume} variant="solid">
+              View resume ↗
             </ButtonLink>
             <ButtonLink href={`mailto:${profile.email}`}>Email</ButtonLink>
             <ButtonLink href={profile.linkedin}>LinkedIn</ButtonLink>
@@ -210,8 +210,8 @@ export default function Home() {
             <ButtonLink href={`mailto:${profile.email}`} variant="solid">
               {profile.email}
             </ButtonLink>
-            <ButtonLink href={profile.resume} download>
-              Resume (PDF)
+            <ButtonLink href={profile.resume}>
+              Resume
             </ButtonLink>
             <ButtonLink href={profile.linkedin}>LinkedIn</ButtonLink>
             <ButtonLink href={profile.github}>GitHub</ButtonLink>

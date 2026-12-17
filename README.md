@@ -20,6 +20,6 @@ Requires Node 20.9 or newer.
 ## Structure
 - `content/site.ts`: all site text
 - `app/hrms/page.tsx`: the HRMS case study
-- `public/Mansi_Dhokiya_Resume.pdf`: the downloadable resume
+- Resume: hosted on Google Drive, linked from `profile.resume` in `content/site.ts` (`/resume/` redirects to it)
 
 Every push to `main` rebuilds and redeploys the site through `.github/workflows/deploy.yml`.

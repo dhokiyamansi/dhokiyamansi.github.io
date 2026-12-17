@@ -15,7 +15,7 @@ export const profile = {
   email: "mansidhokiya9@gmail.com",
   linkedin: "https://www.linkedin.com/in/mansi-dhokiya/",
   github: "https://github.com/dhokiyamansi",
-  resume: "/Mansi_Dhokiya_Resume.pdf",
+  resume: "https://drive.google.com/file/d/1bIVbvKATNcggUFwikYXzvAVISkY1Oz5K/view?usp=drive_link",
   url: "https://dhokiyamansi.github.io",
 };
 
